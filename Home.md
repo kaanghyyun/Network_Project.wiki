@@ -1,1 +1,1 @@
-[네트워크 프로젝트](https://github.com/kaanghyyun/Network_Project/wiki/%EC%A1%B8%EC%97%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8(201910096_%EA%B9%80%EA%B0%95%ED%98%84)
+[네트워크 프로젝트](https://github.com/kaanghyyun/Network_Project/wiki/%EC%A1%B8%EC%97%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
